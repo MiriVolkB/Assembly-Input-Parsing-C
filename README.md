@@ -71,4 +71,4 @@ The first line gives the number of instruction words (23) and data words (11). A
 | `ex1.as` | A valid program |
 | `err.as` | Many kinds of errors and their messages |
 | `mac.as` | Macros used in the middle of a line, which are not supported and give errors |
-| `empty_file.as` | An empty file |
+| `empty_file.as` | A file with nothing but a blank line |
